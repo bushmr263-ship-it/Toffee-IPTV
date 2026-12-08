@@ -2,9 +2,9 @@
   "name": "Live and Upcoming Sports Data",
   "owner": "Monirul Islam",
   "telegram_channel": "https://t.me/sm_iptv_bd",
-  "last_update_time": "12:33:01 PM 07-12-2026",
+  "last_update_time": "07:03:23 AM 08-12-2026",
   "total_matches": 191,
-  "live_match": 20,
+  "live_match": 23,
   "matches": [
     {
       "status": "LIVE",
@@ -855,7 +855,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Boxing",
       "event_name": "Monday Night RAW Vs Monday Night RAW",
       "eventInfo": {
@@ -907,7 +907,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "Football",
       "event_name": "Alianza Lima Vs Universitario de Deportes",
       "eventInfo": {
@@ -931,7 +931,7 @@
       ]
     },
     {
-      "status": "UPCOMING",
+      "status": "LIVE",
       "Category": "American football",
       "event_name": "Seattle Seahawks Vs Dallas Cowboys",
       "eventInfo": {
@@ -5735,5 +5735,5 @@
       ]
     }
   ],
-  "synced_at_bd": "2026-12-07 12:34:31"
+  "synced_at_bd": "2026-12-08 07:25:01"
 }
